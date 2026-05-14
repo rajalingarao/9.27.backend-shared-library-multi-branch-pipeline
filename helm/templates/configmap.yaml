@@ -4,4 +4,4 @@ metadata:
   name: backend
   namespace: expense
 data:
-  DB_HOST: db-dev.lingaiah.online
+  DB_HOST: db-dev.lithesh.shop
