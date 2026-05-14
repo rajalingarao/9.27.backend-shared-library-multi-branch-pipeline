@@ -12,7 +12,7 @@
 
 
 //with multi branch pipelines.
-@Library('jenkins-shared-library') _
+@Library('expense-jenkins-shared-library') _
 
 //create variable of map type and set the values
 def configMap =[
